@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A practical AI-powered clarity check for handmade and product listings." />
+    <title>Listing Lens | Make your product listing easier to buy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Listing Lens home"><span class="brand-mark">LL</span> Listing Lens</a>
+      <a class="header-link" href="#audit">Free clarity check</a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="eyebrow">For independent product sellers</div>
+        <h1>Make your listing<br /><em>easier to buy.</em></h1>
+        <p class="hero-copy">Get a fast clarity check now. Get a practical AI audit that tells buyers what they need to know, without sounding generic.</p>
+        <a class="button button-primary" href="#audit">Check a listing</a>
+        <p class="microcopy">No account needed for the free check.</p>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-label art-label-top">clear title</div>
+          <div class="product-card">
+            <div class="product-image"><span>YOUR<br />PRODUCT</span></div>
+            <div class="product-lines"><i></i><i></i><i></i></div>
+          </div>
+          <div class="art-label art-label-bottom">buyer questions answered</div>
+        </div>
+      </section>
+
+      <section class="proof-band" aria-label="What Listing Lens checks">
+        <p>Specificity</p><span></span><p>Buyer confidence</p><span></span><p>Search clarity</p><span></span><p>Conversion friction</p>
+      </section>
+
+      <section class="audit-section" id="audit">
+        <div class="section-intro">
+          <div class="eyebrow">Two-minute free check</div>
+          <h2>Does your listing answer the questions that stop a sale?</h2>
+          <p>Paste the copy from a product page. We will flag missing basics and show where a fuller audit can help.</p>
+        </div>
+        <form id="audit-form" class="audit-form">
+          <label>
+            Listing title
+            <input id="title" name="title" maxlength="180" placeholder="e.g. Handmade soy candle, lavender" required />
+          </label>
+          <label>
+            Description or key details
+            <textarea id="description" name="description" maxlength="8000" placeholder="Paste your listing description, materials, sizing, shipping details, and anything else a buyer sees." required></textarea>
+          </label>
+          <button class="button button-primary" type="submit">Run free check</button>
+          <p class="form-note">Your text stays in this browser for this free check.</p>
+        </form>
+      </section>
+
+      <section id="results" class="results hidden" aria-live="polite">
+        <div class="score-panel">
+          <div><span class="score-label">Listing readiness</span><strong id="score">0</strong><span class="out-of">/ 100</span></div>
+          <p id="score-summary"></p>
+        </div>
+        <div class="findings">
+          <div class="finding-block"><h3>What is working</h3><ul id="strengths"></ul></div>
+          <div class="finding-block"><h3>What may make buyers hesitate</h3><ul id="gaps"></ul></div>
+        </div>
+        <div class="offer-panel">
+          <div><div class="eyebrow">Full AI listing audit</div><h3>Get the words and structure to fix it.</h3><p>Receive a revised title, buyer-first description, key image messages, FAQ ideas, and prioritized fixes within 24 hours.</p></div>
+          <div class="offer-action"><strong>$9.90</strong><a id="checkout-link" class="button button-dark" href="https://wangster517.gumroad.com/l/kitiww" target="_blank" rel="noreferrer">Get my full audit</a><small>Secure checkout opens on Gumroad.</small></div>
+        </div>
+      </section>
+
+      <section class="how-section">
+        <div class="section-intro"><div class="eyebrow">What you receive</div><h2>Useful feedback, not generic AI filler.</h2></div>
+        <div class="steps">
+          <article><span>01</span><h3>Buyer-view audit</h3><p>Find missing information, vague claims, and moments where a shopper has to guess.</p></article>
+          <article><span>02</span><h3>Better listing copy</h3><p>Get a revised title and description structured for quick scanning and real decisions.</p></article>
+          <article><span>03</span><h3>Next actions</h3><p>Know which changes matter first, including photo captions and FAQ topics.</p></article>
+        </div>
+      </section>
+    </main>
+
+    <footer><span>Listing Lens</span><span>Practical AI review for independent sellers.</span></footer>
+    <script src="app.js"></script>
+  </body>
+</html>
